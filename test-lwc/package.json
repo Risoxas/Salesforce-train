@@ -37,5 +37,10 @@
     "**/{aura,lwc}/**": [
       "eslint"
     ]
+  },
+  "overrides": {
+    "@babel/core": "^7.29.6",
+    "brace-expansion": "^2.0.3",
+    "minimatch": "^9.0.7"
   }
 }
